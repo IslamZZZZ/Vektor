@@ -1,0 +1,4 @@
+/home/keusa/exam/Vektor/build/CMakeFiles/sparsevector.dir
+/home/keusa/exam/Vektor/build/CMakeFiles/app.dir
+/home/keusa/exam/Vektor/build/CMakeFiles/edit_cache.dir
+/home/keusa/exam/Vektor/build/CMakeFiles/rebuild_cache.dir
